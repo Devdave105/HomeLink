@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HomeLink — Skip the Agent. Own Your Search.</title>
+  <meta name="description" content="HomeLink connects Nigerian tenants directly with landlords. Browse verified listings in Lagos, Abuja, Port Harcourt and more — no agents, no commission." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION: sticky (travels with page, locks at top on scroll) -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="navbar__logo" aria-label="HomeLink Home">
+        <span class="logo-mark"></span>
+        HomeLink
+      </a>
+      <nav class="navbar__nav" id="nav-menu" aria-label="Primary navigation">
+        <ul class="navbar__links">
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#listings" class="nav-link">Browse Listings</a></li>
+          <li><a href="#landlord" class="nav-link">List Property</a></li>
+        </ul>
+        <a href="#landlord" class="btn btn--accent navbar__cta">List Your Property</a>
+      </nav>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <span class="hero__eyebrow">Nigeria's Direct Property Platform</span>
+          <h1 class="hero__heading">
+            Skip the Agent.<br />
+            Talk to Your<br />
+            <em>Landlord Directly</em>
+          </h1>
+          <p class="hero__sub">
+            HomeLink removes the middleman entirely. Browse thousands of verified properties across Nigeria and open a conversation with the owner — not an agent — in under a minute.
+          </p>
+          <div class="hero__actions">
+            <a href="#listings" class="btn btn--accent btn--lg">Explore Properties</a>
+            <a href="#landlord" class="btn btn--ghost btn--lg">Post a Listing</a>
+          </div>
+          <div class="hero__stats">
+            <div class="stat"><strong>1,400+</strong><span>Active Listings</span></div>
+            <div class="stat-divider"></div>
+            <div class="stat"><strong>320+</strong><span>Verified Landlords</span></div>
+            <div class="stat-divider"></div>
+            <div class="stat"><strong>18</strong><span>States Covered</span></div>
+          </div>
+        </div>
+
+        <!-- Hero slider -->
+        <div class="hero__slider" id="hero-slider">
+          <div class="slider__track" id="slider-track">
+            <div class="slide">
+              <img src="https://i.pinimg.com/1200x/b6/ec/d8/b6ecd86053b23d0fc9906c34a3f7f3aa.jpg" alt="Modern apartment in Lagos" loading="eager" />
+              <div class="slide__caption">4lane, Uyo, Aks</div>
+            </div>
+            <div class="slide">
+              <img src="https://i.pinimg.com/1200x/20/be/63/20be634a93d01e57716d57dcb8aeb084.jpg" alt="Family home in Abuja" loading="lazy" />
+              <div class="slide__caption">Maitama, Abuja</div>
+            </div>
+            <div class="slide">
+              <img src="https://i.pinimg.com/736x/f0/2c/61/f02c6103779fb7e6e9582d34d2ae87b4.jpg" alt="Luxury home in Port Harcourt" loading="lazy" />
+              <div class="slide__caption">GRA Phase 2, Port Harcourt</div>
+            </div>
+          </div>
+          <button class="slider__btn slider__btn--prev" id="slide-prev" aria-label="Previous slide"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="slider__btn slider__btn--next" id="slide-next" aria-label="Next slide"><i class="fa-solid fa-chevron-right"></i></button>
+          <div class="slider__dots" id="slider-dots" role="tablist" aria-label="Slide navigation">
+            <button class="dot active" role="tab" aria-selected="true" aria-label="Slide 1"></button>
+            <button class="dot" role="tab" aria-selected="false" aria-label="Slide 2"></button>
+            <button class="dot" role="tab" aria-selected="false" aria-label="Slide 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how-it-works section-pad" id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">How It Works</span>
+          <h2 class="section-heading">From Search to Keys in Three Steps</h2>
+          <p class="section-sub">No paperwork jungle, no waiting on agents. HomeLink keeps the process fast, transparent, and entirely in your hands.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card" data-step="1">
+            <div class="step-icon-wrap"><i class="fa-solid fa-house-chimney-user"></i></div>
+            <div class="step-number">01</div>
+            <h3>Landlords Post Their Property</h3>
+            <p>Owners create a detailed listing with real photos, accurate pricing, and their direct contact. Every post is reviewed before it goes live.</p>
+          </div>
+          <div class="step-card step-card--accent" data-step="2">
+            <div class="step-icon-wrap"><i class="fa-solid fa-magnifying-glass-location"></i></div>
+            <div class="step-number">02</div>
+            <h3>You Search on Your Terms</h3>
+            <p>Filter by city, neighbourhood, price range, and property type. Every result is a live, verified listing — no ghost properties, no outdated posts.</p>
+          </div>
+          <div class="step-card" data-step="3">
+            <div class="step-icon-wrap"><i class="fa-brands fa-whatsapp"></i></div>
+            <div class="step-number">03</div>
+            <h3>Message the Owner Directly</h3>
+            <p>One tap connects you to the landlord on WhatsApp. Ask questions, book a viewing, and agree on terms — all without an agent taking a cut.</p>
+          </div>
+        </div>
+        <div class="section-cta">
+          <a href="#listings" class="btn btn--accent">Start Browsing Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED LISTINGS -->
+    <section class="listings section-pad" id="listings">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Featured Properties</span>
+          <h2 class="section-heading">Handpicked Homes Across Nigeria</h2>
+          <p class="section-sub">Every listing below is posted by a verified landlord. Priced by the owner, not inflated by commission.</p>
+        </div>
+
+        <div class="listings-grid">
+
+          <!-- Card 1: Lagos -->
+          <article class="listing-card">
+            <div class="listing-card__image-wrap">
+              <div class="card-slider" data-card-slider>
+                <div class="card-slider__track">
+                  <div class="card-slide"><img src="https://i.pinimg.com/1200x/0f/8d/a6/0f8da6d2065cf970ac83c49b319e08f5.jpg" alt="Living area — Lekki flat" loading="lazy" /></div>
+                  <div class="card-slide"><img src="https://i.pinimg.com/1200x/0f/8d/a6/0f8da6d2065cf970ac83c49b319e08f5.jpg" alt="Kitchen — Lekki flat" loading="lazy" /></div>
+                  <div class="card-slide"><img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=700&q=80&auto=format&fit=crop" alt="Bedroom — Lekki flat" loading="lazy" /></div>
+                </div>
+                <button class="card-slider__btn card-slider__btn--prev" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="card-slider__btn card-slider__btn--next" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></button>
+                <div class="card-slider__dots">
+                  <span class="card-dot active"></span><span class="card-dot"></span><span class="card-dot"></span>
+                </div>
+              </div>
+              <span class="listing-badge listing-badge--rent">For Rent</span>
+            </div>
+            <div class="listing-card__body">
+              <span class="listing-location"><i class="fa-solid fa-location-dot"></i> Lekki Phase 1, Lagos</span>
+              <h3 class="listing-card__title">Executive 3-Bedroom Flat with Boys Quarters</h3>
+              <div class="listing-card__details">
+                <span><i class="fa-solid fa-bed"></i> 3 Beds</span>
+                <span><i class="fa-solid fa-shower"></i> 2 Baths</span>
+                <span><i class="fa-solid fa-car"></i> Parking</span>
+              </div>
+              <div class="listing-card__footer">
+                <strong class="listing-price">&#8358;2,400,000<span>/yr</span></strong>
+                <a href="#landlord" class="btn btn--sm btn--accent">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Abuja -->
+          <article class="listing-card listing-card--featured">
+            <div class="listing-card__image-wrap">
+              <div class="card-slider" data-card-slider>
+                <div class="card-slider__track">
+                  <div class="card-slide"><img src="https://i.pinimg.com/736x/fb/93/5e/fb935ef170b054c90505066ab807736b.jpg" alt="Exterior — Maitama duplex" loading="lazy" /></div>
+                  <div class="card-slide"><img src="https://images.unsplash.com/photo-1576941089067-2de3c901e126?w=700&q=80&auto=format&fit=crop" alt="Pool — Maitama duplex" loading="lazy" /></div>
+                  <div class="card-slide"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=700&q=80&auto=format&fit=crop" alt="Living room — Maitama duplex" loading="lazy" /></div>
+                </div>
+                <button class="card-slider__btn card-slider__btn--prev" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="card-slider__btn card-slider__btn--next" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></button>
+                <div class="card-slider__dots">
+                  <span class="card-dot active"></span><span class="card-dot"></span><span class="card-dot"></span>
+                </div>
+              </div>
+              <span class="listing-badge listing-badge--sale">For Sale</span>
+              <span class="listing-badge listing-badge--featured-label">Featured</span>
+            </div>
+            <div class="listing-card__body">
+              <span class="listing-location"><i class="fa-solid fa-location-dot"></i> Maitama, Abuja</span>
+              <h3 class="listing-card__title">4-Bedroom Luxury Duplex with Swimming Pool</h3>
+              <div class="listing-card__details">
+                <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                <span><i class="fa-solid fa-shower"></i> 4 Baths</span>
+                <span><i class="fa-solid fa-water-ladder"></i> Pool</span>
+              </div>
+              <div class="listing-card__footer">
+                <strong class="listing-price">&#8358;85,000,000</strong>
+                <a href="#landlord" class="btn btn--sm btn--accent">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Port Harcourt -->
+          <article class="listing-card">
+            <div class="listing-card__image-wrap">
+              <div class="card-slider" data-card-slider>
+                <div class="card-slider__track">
+                  <div class="card-slide"><img src="https://i.pinimg.com/1200x/85/b0/ef/85b0efc3084fcfba53c36a2b5ccd35b6.jpg" alt="Front view — GRA apartment" loading="lazy" /></div>
+                  <div class="card-slide"><img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=700&q=80&auto=format&fit=crop" alt="Bedroom — GRA apartment" loading="lazy" /></div>
+                  <div class="card-slide"><img src="https://images.unsplash.com/photo-1502005097973-6a7082348e28?w=700&q=80&auto=format&fit=crop" alt="Kitchen — GRA apartment" loading="lazy" /></div>
+                </div>
+                <button class="card-slider__btn card-slider__btn--prev" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="card-slider__btn card-slider__btn--next" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></button>
+                <div class="card-slider__dots">
+                  <span class="card-dot active"></span><span class="card-dot"></span><span class="card-dot"></span>
+                </div>
+              </div>
+              <span class="listing-badge listing-badge--rent">For Rent</span>
+            </div>
+            <div class="listing-card__body">
+              <span class="listing-location"><i class="fa-solid fa-location-dot"></i> GRA Phase 2, Port Harcourt</span>
+              <h3 class="listing-card__title">Fully Serviced 2-Bedroom Apartment</h3>
+              <div class="listing-card__details">
+                <span><i class="fa-solid fa-bed"></i> 2 Beds</span>
+                <span><i class="fa-solid fa-shower"></i> 2 Baths</span>
+                <span><i class="fa-solid fa-bolt"></i> 24hr Power</span>
+              </div>
+              <div class="listing-card__footer">
+                <strong class="listing-price">&#8358;1,200,000<span>/yr</span></strong>
+                <a href="#landlord" class="btn btn--sm btn--accent">View Details</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="section-cta">
+          <a href="#landlord" class="btn btn--outline btn--lg">Browse All Properties <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY HOMELINK -->
+    <section class="benefits section-pad" id="benefits">
+      <div class="container benefits__inner">
+        <div class="benefits__text">
+          <span class="section-tag">Our Advantage</span>
+          <h2 class="section-heading">A Smarter Way to Rent or Buy in Nigeria</h2>
+          <p class="section-sub">Agent commissions, phone-tag, and fake listings are the old way. HomeLink was built from the ground up to fix every part of that experience.</p>
+          <a href="#listings" class="btn btn--accent btn--lg">See Available Homes</a>
+        </div>
+        <div class="benefits__grid">
+          <div class="benefit-card">
+            <div class="benefit-icon"><i class="fa-solid fa-handshake"></i></div>
+            <h4>Owner-to-Tenant Connection</h4>
+            <p>Every conversation starts with the actual property owner. Get accurate answers, make real decisions, and move faster on homes you love.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon"><i class="fa-solid fa-piggy-bank"></i></div>
+            <h4>Keep Your Commission Money</h4>
+            <p>Agent fees in Nigeria can add up to 10% of the annual rent. On HomeLink, that money stays with you — every single time.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h4>Replies Within the Hour</h4>
+            <p>WhatsApp-first communication means landlords respond quickly. Book a viewing the same day and stop losing good properties to slow processes.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h4>Every Listing is Verified</h4>
+            <p>We confirm identity, ownership, and availability before any property goes live. You will never show up to a property that does not exist.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LANDLORD CTA — full background image section -->
+    <section class="landlord-cta" id="landlord">
+      <div class="landlord-cta__bg" aria-hidden="true"></div>
+      <div class="container landlord-cta__inner">
+        <div class="landlord-cta__content">
+          <span class="section-tag section-tag--light">For Property Owners</span>
+          <h2 class="landlord-cta__heading">
+            Your Next Tenant is Already Searching.<br />
+            Make Sure They Find <em>You</em>.
+          </h2>
+          <p class="landlord-cta__sub">
+            Join over 320 landlords who cut their average vacancy time from 6 weeks to 12 days using HomeLink. Post your property in under 10 minutes and start receiving direct enquiries today — no agent fees, no platform commission.
+          </p>
+          <div class="landlord-cta__stats">
+            <div class="lc-stat">
+              <strong>12 days</strong>
+              <span>Average time to secure a tenant</span>
+            </div>
+            <div class="lc-stat">
+              <strong>0%</strong>
+              <span>Commission charged to landlords</span>
+            </div>
+            <div class="lc-stat">
+              <strong>94%</strong>
+              <span>Landlords who re-list with HomeLink</span>
+            </div>
+          </div>
+          <div class="landlord-cta__actions">
+            <a href="#" class="btn btn--accent btn--lg">Post Your Property Free</a>
+            <a href="#how-it-works" class="btn btn--ghost-light btn--lg">See How It Works</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="navbar__logo footer__logo"><span class="logo-mark"></span>HomeLink</a>
+        <p>Connecting Nigerian tenants and landlords directly — no agents, no inflated fees, no wasted trips.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#">Privacy Policy</a>
+      </nav>
+      <p class="footer__copy">&copy; 2025 HomeLink Technologies Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
